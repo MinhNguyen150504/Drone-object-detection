@@ -15,7 +15,7 @@ Object detection on drone (aerial) imagery using YOLO. This project explores how
 
 _Sample detection results will be added here after the baseline is trained._
 
-<!-- ![demo](results/demo.jpg) -->
+![Class distribution](results/class_distribution.png)
 
 ## Dataset
 
@@ -56,7 +56,7 @@ Training and inference commands will be added once the baseline is ready.
 ## Roadmap
 
 - [x] Initialize repository
-- [ ] Explore dataset (class distribution, object sizes)
+- [x] Explore dataset (class distribution, object sizes)
 - [ ] Convert annotations to YOLO format
 - [ ] Train baseline model (YOLOv8n)
 - [ ] Evaluate and analyze failure cases
